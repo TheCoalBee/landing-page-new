@@ -10,7 +10,9 @@
     background-color: #1F2937;
     display:flex;
     justify-content: space-between;
-    padding:0 50px;
+    align-items:center;
+    padding:18px 14.5%;
+
 }
 
 #header-logo {
@@ -18,9 +20,21 @@
     color:#F9FAF8;
 }
 
+#header li {
+    list-style-type: none;
+    display:inline-block;
+    margin-left:20px;
+    color:#F9FAF8;
+    font-size:18px;
+}
+
 #hero {
     background-color: #1F2937;
     display:flex;
+    padding:101px 14.5% 133px 14.5%;
+}
+#hero-info {
+    flex:0.96;
 }
 #hero-info h1 {
     font-size: 48px;
@@ -35,17 +49,55 @@
     background-color: #3882F6;
 }
 
+#hero-img{
+    flex:1;
+    background-color: green;
+    height:237px;
+    object-fit: cover;
+    overflow:hidden;
+}
+
 #random-info {
-    background-color: yellow;
+    display:flex;
+    flex-direction: column;
+    align-items:center;
+    padding:48px 14.5%;
 }
 #random-info h1 {
     font-size:36px;
     font-weight:bolder;
     color:#1F2937;
+    margin-bottom:48px;
+}
+
+#info-blocks {
+    display:flex;
+    align-items:center;
+    margin-bottom:74px;
+    gap:30px;
+}
+.info-block {
+    display:flex;
+    flex-direction: column;
+    align-items:center;
+    width:188px;
+}
+.info-square {
+    border:4px #3882F6 solid;
+    height:160px;
+    aspect-ratio:1/1;
+    border-radius:15px;
+    margin-bottom:7px;
+}
+.info-block p {
+    width:179px;
+    font-size:18px;
+    text-align:center;
 }
 
 #testimonial {
     background-color: #E5E7EB;
+    padding:0 14.5%;
 }
 #quote {
     font-size:36px;
@@ -56,8 +108,11 @@
 
 #call-to-action {
     background-color: #3882F6;
+    padding:0 14.5%;
 }
 
 #footer {
     background-color: black;
+    padding:0 14.5%;
+    height:50vh;
 }
