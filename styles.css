@@ -97,22 +97,28 @@
 
 #testimonial {
     background-color: #E5E7EB;
-    padding:0 14.5%;
+    padding:131px 23.85% 102px 23.85%;
 }
 #quote {
     font-size:36px;
-    font-weight:lighter;
+    font-weight:300;
     color:#1F2937;
     font-style:italic;
+}
+#author {
+    text-align:right;
+    font-weight:bold;
+    font-size:24px;
 }
 
 #call-to-action {
     background-color: #3882F6;
+    background-color: #fff;
     padding:0 14.5%;
 }
 
 #footer {
     background-color: black;
     padding:0 14.5%;
-    height:50vh;
+    height:1000px;
 }
